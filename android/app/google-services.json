@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "151124867787",
+    "project_id": "hamedo-420f3",
+    "storage_bucket": "hamedo-420f3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:151124867787:android:ef92b8f4178dd8f548b94e",
+        "android_client_info": {
+          "package_name": "com.example.kiosk_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD32LC-bVs75tlRG0fysHUsln5zBoucYIA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
